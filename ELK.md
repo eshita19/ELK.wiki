@@ -17,4 +17,6 @@
    - `HEAD <index>/_doc/<doc_ID>`: Check if doc exists
    - `POST _bulk`: Bulk data post to ES.
    - GET `<index>/_search?q=<search_text>` : Searches for all documents having search text.
+   - ES DSL examples:
+    <img width="456" alt="Screenshot 2021-09-19 at 11 45 43 AM" src="https://user-images.githubusercontent.com/33754197/133917505-90daf108-f49c-4fbd-8e46-7a439153b2b0.png">
 
