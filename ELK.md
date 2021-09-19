@@ -5,6 +5,7 @@
    - Its fast because it uses Inverted index for faster json documents search.
    - Terminologies mapping => Index -> Table, JSON Doc -> Table row, Indexing -> Insert data.
 <img width="1395" alt="Screenshot 2021-09-19 at 9 30 42 AM" src="https://user-images.githubusercontent.com/33754197/133915269-f7bd8e52-3cdb-40bc-a6c9-2803dcb992d3.png">
+<img width="1379" alt="Screenshot 2021-09-19 at 11 28 54 AM" src="https://user-images.githubusercontent.com/33754197/133917190-c38e1836-37c5-4ca0-934d-466e0feb63eb.png">
 
  - **Elastic Search commands** :
    - Get ElasticSearch info: `curl -i -XGET 'localhost:9200'`
