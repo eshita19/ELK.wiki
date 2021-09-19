@@ -4,5 +4,6 @@
    - It provides a distributed, multitenant-capable full-text search engine with an HTTP web interface and schema-free JSON documents.
    - Its fast because it uses Inverted index for faster json documents search.
    - Terminologies mapping => Index -> Schema, Doc_type -> Table, JSON Doc -> Table row, Indexing -> Insert data.
+<img width="1395" alt="Screenshot 2021-09-19 at 9 30 42 AM" src="https://user-images.githubusercontent.com/33754197/133915269-f7bd8e52-3cdb-40bc-a6c9-2803dcb992d3.png">
  - **Elastic Search commands**:
    - Get ElasticSearch info: `curl -i -XGET 'localhost:9200'`
