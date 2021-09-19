@@ -14,3 +14,4 @@
    - `GET <index>/_search`:  Gets all documents belonging to the index.
    - `GET <index>`: Retrieves info about the index.
    - `HEAD <index>/_doc/<doc_ID>`: Check if doc exists
+   - `POST _bulk`: Bulk data post to ES.
