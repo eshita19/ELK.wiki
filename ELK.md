@@ -8,7 +8,8 @@
 
  - **Elastic Search commands** :
    - Get ElasticSearch info: `curl -i -XGET 'localhost:9200'`
-   - POST <index>/_doc/<doc_ID> : Add new document to index. doc_ID is optional, otheriwse ES will generate it.
-   - PUT <index>/_doc/<doc_ID>: Update existing document.
-   - GET <index>/_search:  Gets all documents belonging to the index.
-   - GET <index>: Retrieves info about the index.
+   - `POST <index>/_doc/<doc_ID>` : Add new document to index. doc_ID is optional, otheriwse ES will generate it.
+   - `PUT <index>/_doc/<doc_ID>`: Update existing document.
+   - `GET <index>/_search`:  Gets all documents belonging to the index.
+   - `GET <index>`: Retrieves info about the index.
+   - `HEAD <index>/_doc/<doc_ID>`: Check if doc exists
